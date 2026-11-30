@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
+  <defs>
+    <radialGradient id="glow" cx="20%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#17123a"/>
+      <stop offset="60%" stop-color="#07070f"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f2f4fb"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="260" rx="16" fill="url(#glow)"/>
+  <rect x="60" y="62" width="5" height="136" rx="2" fill="url(#accent)"/>
+  <text x="88" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="300" fill="url(#title)">Orlenny Nuñez</text>
+  <text x="88" y="162" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#a3a9c6">Industrial Engineer | AI Process Automation | Quality &amp; Continuous Improvement</text>
+  <text x="88" y="200" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" letter-spacing="2" fill="#60a5fa">N8N · RETELL AI · RAG · PYTHON · CLAUDE CODE</text>
+  <g stroke="#a78bfa" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+    <rect x="860" y="70" width="52" height="52" rx="10" fill="#140f2e" stroke="#2e2663"/>
+    <path d="M876 96l-5 5 5 5M896 96l5 5-5 5M893 92l-4 12"/>
+    <rect x="860" y="138" width="52" height="52" rx="10" fill="#0d0e22" stroke="#23264a"/>
+    <rect x="872" y="150" width="28" height="28" rx="4"/>
+    <path d="M880 146v4M892 146v4M880 178v4M892 178v4"/>
+  </g>
+</svg>
