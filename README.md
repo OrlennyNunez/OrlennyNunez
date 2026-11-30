@@ -1,34 +1,66 @@
-# Readme
-<p align="center">
-  <img src="Banner.png" alt="Orlenny Nuñez - AI Enthusiast" width="800"/>
+# Hi 👋, I'm Orlenny Nuñez
+
+### Industrial Engineer | AI Process Automation | Quality & Continuous Improvement
+
+- 🔭 Industrial Engineer with 20+ years in global automotive manufacturing (General Motors, Brazil and Venezuela). Most recently Quality Engineer at General Motors Brasil (Dec 2024 – Oct 2026)
+
+- 🌱 I'm currently learning **AI agents, n8n, RAG and Python**
+
+- 🧠 I design **AI agents with RAG** and **n8n workflows** that automate repetitive processes, and I use **Claude Code** and Python to manage them
+
+- 🤝 Open to **AI and automation projects** (especially n8n and No-Code workflows) and freelance work
+
+- 💬 Ask me about **n8n, Make, Airtable, Supabase, Zapier, PostgreSQL and AI agents**
+
+- 📈 Fun fact: I've led teams of up to **120 people** and delivered savings of up to **USD 3.7M per year**, and I'm now bringing that process mindset into AI automation
+
+## 🚀 Featured projects
+
+**Voice scheduling agent (n8n + Retell AI + Google Workspace)**
+- Phone agent for a clinic that answers questions and **books, reschedules and cancels appointments** by voice
+- Two decoupled n8n workflows: one updates the agent's prompt from Google Docs, the other handles scheduling tools and call events
+- Custom scheduling engine (Node.js) with doctor schedules, service durations, closed dates, double-booking prevention and automated tests
+- Tested end to end on a local server with a voice console; the Retell integration is prepared but not run, to avoid usage costs
+- Demo data only; patient data would require provider data-processing agreements before real use
+
+**RAG agent for a coworking space (n8n)**
+- Conversational agent with memory that answers from a vector knowledge base (Pinecone, OpenAI embeddings)
+- Tools connected to Airtable to search members and events, and to book events from the chat
+
+**Virtual e-commerce assistant (n8n)**
+- Assistant that handles customer inquiries and queries the product catalog in Google Sheets, supported by RAG with Pinecone
+
+## 🛠️ Languages and Tools
+
+<p align="left">
+<a href="https://developer.mozilla.org/en-US/docs/Web/figma" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=figma" alt="figma" width="40" height="40"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/postgresql" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=postgres" alt="postgresql" width="40" height="40"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/></a>
+<a href="https://github.com/OrlennyNunez" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=github" alt="github" width="40" height="40"/></a>
+<a href="https://cdn.simpleicons.org/zapier/FF4A00" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/zapier/FF4A00" alt="zapier" width="40" height="40"/></a>
 </p>
-About me
-# Hi 👋, I'm OrlennyNunez
 
-### Artificial Intelligence enthusiast 
+- **AI & automation:** n8n, Make, Zapier, Power Automate, Claude Code, AI agents, RAG (Pinecone), prompt engineering
+- **Data & tools:** Python (developing), PostgreSQL, Supabase, Airtable, Excel, Power BI, Google Sheets
+- **Quality & improvement:** Six Sigma, Lean Manufacturing, FMEA, Statistical Process Control, Root Cause Analysis, ISO 9001 (internal auditor), TPM
+- **Agile:** Professional Scrum Master, Kanban, OKR, Design Thinking
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=OrlennyNunez&label=Profile views&color=0e75b6&style=flat" alt="OrlennyNunez" /> </p>
+## 🎓 Education & certifications
 
-- 🔭 I'm currently working on **Industrial Engineer**
+- Industrial Engineer, Universidad de Carabobo (Venezuela)
+- Professional Scrum Master (Scrum.org)
+- Generative AI: Prompt Engineering with ChatGPT-4 (Udemy, 2025)
+- Professional Agilist and Design Thinking (Mindmaster, 2021)
 
-- 🌱 I'm currently learning **AI, n8n, python**
+## 🌍 Languages
 
-- 👯 I'm looking to collaborate on **AI and automation projects (especially n8n and No-Code workflows) to gain practical experience and deepen my knowledge.**
-
-- 🤝 I'm looking for help with **learning No-Code workflow**
-
-- 💬 Ask me about **n8n, Make, Airtable, Supabase, Zapier, Make, PostgreSQL**
-
-- 📫 How to reach me **orlys12@hotmail.com**
-
-- ⚡ Fun fact **I’m fascinated by how simple workflows can turn into smart solutions**
+Spanish (native) · Portuguese (fluent) · English (intermediate)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://github.com/OrlennyNunez" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="OrlennyNunez" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/orlenny-nunez-336a5782" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/orlenny-nunez-336a5782" height="30" width="40" /></a>
+<a href="https://github.com/OrlennyNunez" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/GitHub-OrlennyNunez-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/orlenny-nunez-336a5782" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-orlenny--nunez-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.upwork.com/freelancers/~019908ca5d657ab1df" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Upwork-Hire%20me-6FDA44?style=flat&logo=upwork&logoColor=white" alt="Upwork"/></a>
+<a href="mailto:orlys12@hotmail.com"><img src="https://img.shields.io/badge/Email-orlys12%40hotmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:orlenny33@gmail.com"><img src="https://img.shields.io/badge/Email-orlenny33%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/figma" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=figma" alt="figma" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postgresql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postgres" alt="postgresql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/zapier" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/zapier/FF4A00" alt="zapier" width="40" height="40"/> </a></p>
-
